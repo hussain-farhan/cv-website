@@ -30,6 +30,8 @@ This is my personal CV website developed as an academic assignment. It presents 
 **Name:** Muhammad Hussain Farhan
 **Roll No:** (Add Your Roll No Here)
 
+## Live Website Link
+https://vercel.com/muhammadhussainfarhan1-9788s-projects/cv-website/CHaUyMLdXgfSjEXxizV49UDc1Sq8
 
 ---
 
